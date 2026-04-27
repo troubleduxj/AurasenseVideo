@@ -1,0 +1,6 @@
+{
+  "name": "抖文案神器 (DouScript Master)",
+  "description": "抓取并自动重写抖音热门文案，生成口播脚本，并内置提词器功能的创作辅助工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
